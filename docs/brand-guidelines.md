@@ -109,6 +109,7 @@ Text primary     #FAFAF7    warm off-white
 Text secondary   #A8A29E    muted warm gray
 Accent           #D97706    slightly brighter amber for visibility
 Accent hover     #F59E0B    lighter amber on hover
+Danger           #F87171    lighter red, so text stays readable
 ```
 
 Dark mode should feel like the same room with the lights dimmed — not a different room entirely. Same warmth, same proportions, just inverted.

@@ -50,7 +50,7 @@
     --muted-foreground: var(--color-driftwood);
     --accent: var(--color-surface-raised);
     --accent-foreground: var(--color-warm-white);
-    --destructive: var(--color-rose);
+    --destructive: var(--color-rose-light);
     --destructive-foreground: var(--color-warm-white);
     --border: var(--color-elevated);
     --input: var(--color-elevated);
