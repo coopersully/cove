@@ -33,6 +33,7 @@
   --color-sage-light: #22C55E;
   --color-sky: #0369A1;
   --color-rose: #B91C1C;
+  --color-rose-light: #F87171;
 
   /* ---- Dark Mode Surfaces ---- */
   --color-surface-deep: #151311;
@@ -41,6 +42,8 @@
   --color-elevated: #44403C;
 
   /* ---- Typography ---- */
+  /* --font-sans is Tailwind's default, so it sets the font for the whole app. */
+  --font-sans: "Inter", sans-serif;
   --font-display: "Inter", sans-serif;
   --font-body: "Inter", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
